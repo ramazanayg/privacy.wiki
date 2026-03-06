@@ -1,3 +1,6 @@
+by Ramazan Aygun
+Date: 3/5/2026
+
 **Information Leakage and Privacy Concerns in Large Machine Learning Models: Why Trustworthiness Matters**
 
 As machine learning systems scale, their capabilities grow, but so do the risks tied to the data used to train them. Large models now operate in sensitive domains such as healthcare, finance, research, and critical infrastructure. This raises a central challenge: preventing these systems from leaking private or proprietary information.
