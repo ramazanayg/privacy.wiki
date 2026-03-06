@@ -1,4 +1,4 @@
-# # Advancing Fraud Detection for Imbalanced Datasets
+# Advancing Fraud Detection for Imbalanced Datasets
 
 Fraud detection remains one of the most persistent challenges in cybersecurity. Whether in finance, healthcare, insurance, or e-commerce, defenders face a common reality: fraud cases are rare, but the consequences of missing them are severe. Traditional machine learning models and even many Graph Neural Networks (GNNs) struggle when legitimate activity vastly outnumbers fraudulent behavior. This imbalance leads to models that appear accurate on paper yet fail to identify the very cases that matter most.
 
