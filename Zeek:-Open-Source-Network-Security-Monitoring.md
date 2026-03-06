@@ -36,7 +36,7 @@ Additionally, Zeek sits comfortably within modern security stacks, integrating w
 
 ## A Thriving Community and Rapid Development
 
-Zeek’s development is active and community driven, with frequent updates, workshops, and training opportunities. For instance, the Zeek Workshop Europe 2026 showcases ongoing research, hands on training, and the opportunity to engage directly with developers and practitioners. 
+Zeek’s development is active and community driven, with frequent updates, workshops, and training opportunities. For instance, the 2025 NSF Cybersecurity Summit Zeek Workshop showcases ongoing research, hands on training, and the opportunity to engage directly with developers and practitioners. 
 
 The project’s YouTube channel continues to publish release updates, tutorials, and real world integration stories—helping both newcomers and experienced analysts stay current with new features and best practices. 
 
