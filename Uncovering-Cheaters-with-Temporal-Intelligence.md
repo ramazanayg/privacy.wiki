@@ -1,4 +1,4 @@
-# Uncovering Cheaters with Temporal Intelligence: A New Approach to Detecting Hidden Duplicates in Gaming Data
+# Uncovering Cheaters with Temporal Intelligence: Detecting Hidden Duplicates in Gaming Data
 
 Cheating in video games is almost as old as gaming itself—but as games have grown increasingly connected and data-driven, so have the ways people bend the rules. On platforms like Sony’s PlayStation Network (PSN), achievement data (trophies) reveal a user’s progress through a game. And sometimes, duplicated or manipulated trophy records can expose when a player has cheated.
 But catching these cheats is tough. Trophy data is temporal, variable-length, and full of attributes that don’t always help identify suspicious behavior. Traditional duplicate detection tools mostly rely on similarity scores, which struggle to interpret subtle ordering patterns in timestamps.
