@@ -1,4 +1,5 @@
 by Ramazan Aygun
+
 Date: 3/6/2026
 
 # Phishing Resistant MFA: The New Standard for Modern Cybersecurity
@@ -13,7 +14,7 @@ MFA fatigue attacks, where attackers bombard users with push requests until one 
 
 Government agencies and security leaders now warn that not all MFA is equal. Weak MFA forms remain susceptible to phishing, SIM swapping, and prompt bombing attacks. [[cisa.gov]](https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf)
 
-What Makes MFA “Phishing Resistant”?
+## What Makes MFA “Phishing Resistant”?
 
 Phishing resistant MFA eliminates the attacker's ability to steal usable authentication credentials—even if a user interacts with a malicious site. According to NIST and CISA, the only approved phishing resistant MFA methods are:
 
