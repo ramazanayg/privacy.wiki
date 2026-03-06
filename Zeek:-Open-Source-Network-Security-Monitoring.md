@@ -1,6 +1,3 @@
-by Ramazan Aygun
-Date: 3/6/2026
-
 # Zeek: The Powerhouse of Open Source Network Security Monitoring
 
 I had the chance of attending Zeek Training Workshop during 2025 NSF Cybersecurity Summit.
