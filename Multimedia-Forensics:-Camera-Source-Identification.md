@@ -1,4 +1,4 @@
-# A Deep Dive into Ensemble CNNs for Video Source Camera Identification
+# Multimedia Forensics: Ensemble CNNs for Video Source Camera Identification
 
 As multimedia capture devices continue to proliferate—from smartphones and home security cameras to IoT and wearable technologies—the volume of video evidence encountered in digital investigations has surged. This explosion of footage presents both an opportunity and a challenge. While videos provide crucial insights during forensic examinations, verifying their authenticity, integrity, and source origin is essential before they can be used as reliable evidence. Our article addresses this need by introducing a powerful, position aware Convolutional Neural Network (CNN) ensemble framework designed specifically for Video Source Camera Identification (VSCI).
 
